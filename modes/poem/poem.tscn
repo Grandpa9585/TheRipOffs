@@ -1,3 +1,6 @@
 [gd_scene format=3 uid="uid://r7i7jp2vafp4"]
 
+[ext_resource type="Script" uid="uid://difpbdwyvcwsg" path="res://modes/poem/poem.gd" id="1_cosoo"]
+
 [node name="Node2D" type="Node2D" unique_id=1365567242]
+script = ExtResource("1_cosoo")

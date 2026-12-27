@@ -1,5 +1,12 @@
 [gd_scene format=3 uid="uid://ddcagw04dqjyx"]
 
+[ext_resource type="Script" uid="uid://bd4omkvlhs50p" path="res://modes/poem/control.gd" id="1_1rfcp"]
+[ext_resource type="Script" uid="uid://difpbdwyvcwsg" path="res://modes/poem/poem.gd" id="2_1rfcp"]
+
+[sub_resource type="Resource" id="Resource_cosoo"]
+script = ExtResource("2_1rfcp")
+metadata/_custom_type_script = "uid://difpbdwyvcwsg"
+
 [node name="Control" type="Control" unique_id=899705318]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +14,117 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_1rfcp")
+poem = SubResource("Resource_cosoo")
+character = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=2076510676]
+layout_mode = 0
+offset_left = 819.99976
+offset_top = 40.0
+offset_right = 1239.9998
+offset_bottom = 680.0
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=669228628]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 0
+offset_left = -40.0
+offset_top = -40.0
+offset_right = 460.0
+offset_bottom = 680.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="VBoxContainer" type="GridContainer" parent="Panel/MarginContainer" unique_id=1784364262]
+layout_mode = 2
+theme_override_constants/h_separation = 50
+theme_override_constants/v_separation = 50
+columns = 2
+
+[node name="Button" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=925419579]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Text"
+
+[node name="Button2" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1995629448]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Text"
+
+[node name="Button3" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=367516611]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Text"
+
+[node name="Button4" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1860973733]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Text"
+
+[node name="Button5" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1198037158]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Text"
+
+[node name="Button6" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1396229151]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Text"
+
+[node name="Button7" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1754979753]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Text"
+
+[node name="Button8" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1989593111]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Text"
+
+[node name="Button9" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1462190505]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Text"
+
+[node name="Button10" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=55291407]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Text"
+
+[node name="Button11" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1725628730]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Text"
+
+[node name="Button12" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=871153758]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 24
+text = "Text"

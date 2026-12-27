@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="TheRipOffs"
-run/main_scene="uid://bch1gtn5o0fi3"
+run/main_scene="uid://ddcagw04dqjyx"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
