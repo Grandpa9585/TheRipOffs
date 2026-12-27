@@ -1,6 +1,7 @@
 # Godot 4+ specific ignores
 .godot/
-/android/
+android/
+temp/
 
 # Exported binaries and build outputs
 *.exe
