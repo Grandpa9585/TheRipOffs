@@ -1,0 +1,35 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Exported binaries and build outputs
+*.exe
+*.pck
+*.x86_64
+*.apk
+*.aab
+*.ipa
+build/
+export/
+
+# Generated translation binaries (keep source CSV/PO files)
+*.translation
+
+# Temporary / backup files
+*.tmp
+*~
+*.blend1
+
+# Godot C# / .NET (if applicable)
+.mono/
+data_*/
+mono_crash.*.json
+.godot/mono/
+
+# OS & editor noise (or keep in global ~/.gitignore_global)
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+*.swp
+
