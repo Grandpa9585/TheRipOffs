@@ -10,7 +10,7 @@ var instruction_index: int = 0
 
 func _ready() -> void:
 	get_tree().create_timer(5.0)
-	var parsed = TextParser.parse_text("Hello world this is a moderatel long text just passing through{p=5.0} {s=2.0}Hello world this is a text being typed slower")
+	var parsed = TextParser.parse_text("Hello world this is a moderatel long text just passing through{s=1.0}{p=2.0}Hello world this is a text being typed slower")
 	type_message(parsed)
 
 func type_message(input: ParserOk) -> void:
@@ -25,13 +25,11 @@ func _on_type_timer_timeout() -> void:
 	var instruction = dialogue.instructions[instruction_index] if !isInstructionEmpty else null
 	if !isInstructionEmpty && curr == instruction.position:
 		if instruction.type == "speed":
-			content.visible_characters += 1
 			type_timer.wait_time = instruction.value
 			type_timer.start()
 		elif instruction.type == "pause":
-			type_timer.stop()
-			content.visible_characters += 1
 			pause_timer.wait_time = instruction.value
+			type_timer.stop()
 			pause_timer.start()
 		instruction_index += 1
 	elif curr < dialogue.bbcode_text.length():
