@@ -6,7 +6,7 @@ var instructions: Array[ParserInstructionEntry]
 
 func _init(
 	p_bbcode_text: String,
-    p_instructions: Array[ParserInstructionEntry]
+    p_instructions: Array[ParserInstructionEntry] = []
 	) -> void:
 	bbcode_text = p_bbcode_text
-	instructions = p_instructions
+	instructions.assign(p_instructions)

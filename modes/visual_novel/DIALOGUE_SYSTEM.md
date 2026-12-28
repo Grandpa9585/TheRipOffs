@@ -8,9 +8,9 @@ Characters
 - Characters should be able to change what sprite is displayed
 - The position of the characters is capable to be set
 - The characters can have the following programmed actions
-    - translate across the screen
-    - jump in place
-    - shake
+	- translate across the screen
+	- jump in place
+	- shake
 
 Background
 - Background sprite must be capable of being changed
