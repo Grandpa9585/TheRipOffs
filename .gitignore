@@ -3,6 +3,8 @@
 android/
 temp/
 
+test/
+
 # Exported binaries and build outputs
 *.exe
 *.pck
