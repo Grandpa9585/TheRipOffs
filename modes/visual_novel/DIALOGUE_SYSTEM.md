@@ -40,23 +40,15 @@ Sound
     - Intensity may be determined
 
 #### Tags
-[tag=value?] start of the string, dictates the whole dialogue, comma separated
-Lowest precedence
-tag: s(speed, wait time before next letter)=Float, 
-    k(shake, intensity)=0.0...1.0,
-    b(bold), i(itallic)
-
-<tag></tag> modifer for specific sections of text
-Effects cascade
-tag: b(bold), i(itallic)
-
 {tag=value} modifier for when the typing reaches its position
 Highest precedence
 tag: p(pause, wait time before next letter)=Float
 
+Just hardcode the bbcode im ngl
+
 sample:
 
-    "[s=0.5] This is an example of dialogue formatting...{p=1.5} in <b>godot</b>!"
+    "This is an example of dialogue formatting...{p=1.5} in <b>godot</b>!"
 
 it should type one letter every 0.5 seconds until it waits 1.5 seconds after 
 the ellipses then shows "godot" in bold
